@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F8F5F0" />
+  <title>온유한 기록 — Curated Links</title>
+  <meta name="description" content="일상에 작은 여운을 남기는 취향의 물건들을 모아둡니다." />
+
+  <!-- Open Graph (인스타그램/카카오톡 공유 시 미리보기) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="온유한 기록 — Curated Links" />
+  <meta property="og:description" content="일상에 작은 여운을 남기는 취향의 물건들을 모아둡니다." />
+
+  <!-- Fonts: Pretendard & Cormorant Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <main class="shell">
+    <!-- Top Utility Bar -->
+    <header class="topbar">
+      <span class="topbar__mark" id="profile-badge"></span>
+      <button type="button" class="icon-btn" id="share-btn" aria-label="페이지 링크 공유">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/>
+          <polyline points="16 6 12 2 8 6"/>
+          <line x1="12" y1="2" x2="12" y2="15"/>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Profile Hero -->
+    <section class="profile" aria-label="프로필">
+      <div class="profile__avatar-wrap">
+        <img id="profile-avatar" class="profile__avatar" src="" alt="프로필 사진" />
+      </div>
+      <h1 class="profile__name" id="profile-name"></h1>
+      <p class="profile__handle" id="profile-handle"></p>
+      <p class="profile__bio" id="profile-bio"></p>
+      <nav class="socials" id="socials" aria-label="소셜 링크"></nav>
+    </section>
+
+    <!-- Optional Notice -->
+    <section class="notice-wrap" id="notice-wrap" hidden></section>
+
+    <!-- Category Filter -->
+    <section class="filter-bar" aria-label="카테고리 필터">
+      <div class="filter-pills" id="category-pills" role="tablist"></div>
+    </section>
+
+    <!-- Products List -->
+    <section class="products" id="products" aria-label="소개하는 물건"></section>
+
+    <!-- Empty State -->
+    <p class="empty-state" id="empty-state" hidden>
+      아직 등록된 물건이 없어요.
+    </p>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer__note" id="footer-note"></p>
+      <p class="footer__copy" id="footer-copy"></p>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
