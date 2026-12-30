@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <rect width="500" height="500" fill="#E6E4DF"/>
+  <rect x="218" y="128" width="64" height="36" rx="4" fill="#3A3632"/>
+  <path d="M198 164 H302 L314 378 H186 Z" fill="#F8F6F2" stroke="#C5BFB5" stroke-width="2"/>
+  <rect x="210" y="218" width="80" height="92" fill="#EDE9E2"/>
+  <line x1="226" y1="252" x2="274" y2="252" stroke="#8C857B" stroke-width="1.5"/>
+  <line x1="234" y1="268" x2="266" y2="268" stroke="#A8A197" stroke-width="1.5"/>
+  <text x="250" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#8C8378">HAND BALM</text>
+</svg>
