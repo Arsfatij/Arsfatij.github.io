@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <rect width="500" height="500" fill="#EBE7E0"/>
+  <rect x="165" y="130" width="175" height="245" rx="6" fill="#F8F5F0" stroke="#C6BDB0" stroke-width="2"/>
+  <line x1="192" y1="130" x2="192" y2="375" stroke="#DDD5C9" stroke-width="1.5"/>
+  <rect x="215" y="195" width="90" height="36" fill="none" stroke="#B6ACA0" stroke-width="1.5"/>
+  <line x1="232" y1="213" x2="288" y2="213" stroke="#9B9287" stroke-width="1.5"/>
+  <text x="250" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#8C8378">WEEKLY NOTE</text>
+</svg>
