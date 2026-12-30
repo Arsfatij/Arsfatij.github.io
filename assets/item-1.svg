@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <rect width="600" height="450" fill="#ECE7DF"/>
+  <ellipse cx="300" cy="348" rx="115" ry="18" fill="#D4CBBF"/>
+  <path d="M220 185 H355 V308 C355 335 333 348 288 348 C243 348 220 335 220 308 Z" fill="#F7F4EF" stroke="#C5BBAE" stroke-width="2"/>
+  <path d="M355 208 C398 208 398 292 355 292" fill="none" stroke="#F7F4EF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M355 208 C398 208 398 292 355 292" fill="none" stroke="#C5BBAE" stroke-width="2"/>
+  <ellipse cx="287.5" cy="185" rx="67.5" ry="12" fill="#E3DDD3" stroke="#C5BBAE" stroke-width="2"/>
+  <text x="300" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="4" fill="#8C8378">CERAMIC MUG</text>
+</svg>
