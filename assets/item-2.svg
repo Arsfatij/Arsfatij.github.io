@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <rect width="500" height="500" fill="#E9E4DC"/>
+  <path d="M195 190 C195 115 305 115 305 190" fill="none" stroke="#B6AA9A" stroke-width="10" stroke-linecap="round"/>
+  <rect x="145" y="188" width="210" height="215" rx="10" fill="#F6F2EB" stroke="#C7BEB1" stroke-width="2"/>
+  <line x1="175" y1="230" x2="325" y2="230" stroke="#DDD6CB" stroke-width="1.5"/>
+  <text x="250" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#8C8378">LINEN TOTE</text>
+</svg>
