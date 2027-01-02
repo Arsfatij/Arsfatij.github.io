@@ -52,15 +52,45 @@
     socialsEl.innerHTML = validSocials
       .map((item) => {
         const icon = SOCIAL_ICONS[item.type] || SOCIAL_ICONS.link;
-        const isMail = item.url.startsWith("mailto:");
-        const attrs = isMail ? "" : `target="_blank" rel="noopener noreferrer"`;
+        const isMail = item.type === "email" || item.url.startsWith("mailto:");
+        if (isMail) {
+          const email = item.url.replace(/^mailto:/i, "").trim();
+          return `
+            <button type="button" class="social-link" data-copy-email="${escapeHtml(email)}" aria-label="${escapeHtml(item.label || "이메일 복사")}" title="${escapeHtml(email)} 복사">
+              ${icon}
+            </button>
+          `;
+        }
         return `
-          <a class="social-link" href="${escapeHtml(item.url)}" aria-label="${escapeHtml(item.label || item.type)}" title="${escapeHtml(item.label || item.type)}" ${attrs}>
+          <a class="social-link" href="${escapeHtml(item.url)}" aria-label="${escapeHtml(item.label || item.type)}" title="${escapeHtml(item.label || item.type)}" target="_blank" rel="noopener noreferrer">
             ${icon}
           </a>
         `;
       })
       .join("");
+
+    socialsEl.querySelectorAll("[data-copy-email]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const email = btn.dataset.copyEmail;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(email);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = email;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          showToast(`이메일 주소가 복사되었어요 (${email})`);
+        } catch {
+          showToast(email);
+        }
+      });
+    });
 
     const noticeWrap = document.getElementById("notice-wrap");
     if (notice && notice.enabled && notice.text) {
