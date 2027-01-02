@@ -15,12 +15,14 @@ window.SITE_DATA = {
     {
       "type": "blog",
       "label": "Blog",
-      "url": "https://blog.naver.com/"
+      "url": "",
+      "toast": "블로그를 준비중이에요!"
     },
     {
       "type": "youtube",
       "label": "YouTube",
-      "url": "https://youtube.com/"
+      "url": "",
+      "toast": "유튜브를 준비중이에요"
     },
     {
       "type": "email",
