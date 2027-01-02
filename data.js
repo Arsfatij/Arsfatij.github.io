@@ -22,7 +22,7 @@ window.SITE_DATA = {
       "type": "youtube",
       "label": "YouTube",
       "url": "",
-      "toast": "유튜브를 준비중이에요"
+      "toast": "유튜브 준비중이에요!"
     },
     {
       "type": "email",
