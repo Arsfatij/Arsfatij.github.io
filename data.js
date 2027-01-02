@@ -25,7 +25,7 @@ window.SITE_DATA = {
     {
       "type": "email",
       "label": "Email",
-      "url": "mailto:hello@example.com"
+      "url": "mailto:hei_1@naver.com"
     }
   ],
   "notice": {
