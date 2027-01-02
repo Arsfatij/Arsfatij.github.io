@@ -48,10 +48,19 @@
     avatar.alt = `${profile.name || "프로필"} 사진`;
 
     const socialsEl = document.getElementById("socials");
-    const validSocials = (socials || []).filter((item) => item.url && item.url.trim());
+    const validSocials = (socials || []).filter(
+      (item) => (item.url && item.url.trim()) || (item.toast && item.toast.trim())
+    );
     socialsEl.innerHTML = validSocials
       .map((item) => {
         const icon = SOCIAL_ICONS[item.type] || SOCIAL_ICONS.link;
+        if (item.toast && item.toast.trim()) {
+          return `
+            <button type="button" class="social-link" data-toast-msg="${escapeHtml(item.toast.trim())}" aria-label="${escapeHtml(item.label || item.type)}" title="${escapeHtml(item.label || item.type)}">
+              ${icon}
+            </button>
+          `;
+        }
         const isMail = item.type === "email" || item.url.startsWith("mailto:");
         if (isMail) {
           const email = item.url.replace(/^mailto:/i, "").trim();
@@ -69,6 +78,12 @@
       })
       .join("");
 
+    socialsEl.querySelectorAll("[data-toast-msg]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        showToast(btn.dataset.toastMsg);
+      });
+    });
+
     socialsEl.querySelectorAll("[data-copy-email]").forEach((btn) => {
       btn.addEventListener("click", async () => {
         const email = btn.dataset.copyEmail;
@@ -85,7 +100,7 @@
             document.execCommand("copy");
             document.body.removeChild(ta);
           }
-          showToast(`이메일 주소가 복사되었어요 (${email})`);
+          showToast("이메일 주소가 복사되었어요!");
         } catch {
           showToast(email);
         }
